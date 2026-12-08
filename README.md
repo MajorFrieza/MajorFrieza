@@ -31,25 +31,23 @@
 
 ### ✦ Tech stack
 
-I'm currently exploring and learning the technologies below, and I plan to add more over time.
+These are the tools I've actually used in my projects so far. I'm still learning and I'll keep adding to this list.
 
 <p align="center">
   <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=python,dart,js,java,c,cpp,html,css&theme=dark&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,dart,ts,js,java,c,cpp,html,css&theme=dark&perline=9" />
   <br/><br/>
-  <b>Frameworks</b><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,django,bootstrap&theme=dark&perline=8" />
+  <b>Mobile and web</b><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,nextjs,react,django,bootstrap&theme=dark&perline=9" />&nbsp;<img src="icons/drf.svg" width="48" height="48" alt="Django REST Framework" title="Django REST Framework" />
   <br/><br/>
-  <b>Data and tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,docker,git,github,vscode&theme=dark&perline=8" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:9D4EDD,100:0D1117" />
-
-### ✦ Languages I use most
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MajorFrieza&layout=compact&exclude_repo=Portfolio&bg_color=0D1117&title_color=C77DFF&icon_color=9D4EDD&text_color=E0AAFF&hide_border=true" />
+  <b>AI and computer vision</b><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark&perline=9" />&nbsp;<img src="icons/yolo.svg" width="48" height="48" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" />&nbsp;<img src="icons/mlkit.svg" width="48" height="48" alt="Google ML Kit" title="Google ML Kit" />&nbsp;<img src="icons/gemini.svg" width="48" height="48" alt="Gemini API" title="Gemini API" />
+  <br/><br/>
+  <b>Databases</b><br/>
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,mongodb&theme=dark&perline=9" />
+  <br/><br/>
+  <b>Deployment, testing and tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,github,vscode&theme=dark&perline=9" />&nbsp;<img src="icons/render.svg" width="48" height="48" alt="Render" title="Render" />&nbsp;<img src="icons/pytest.svg" width="48" height="48" alt="pytest" title="pytest" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0D0221,50:3C096C,100:7B2CBF" />
