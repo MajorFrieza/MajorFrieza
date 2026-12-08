@@ -38,16 +38,16 @@ These are the tools I've actually used in my projects so far. I'm still learning
   <img src="https://skillicons.dev/icons?i=python,dart,ts,js,java,c,cpp,html,css&theme=dark&perline=9" />
   <br/><br/>
   <b>Mobile and web</b><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,nextjs,react,django,bootstrap&theme=dark&perline=9" />&nbsp;<img src="icons/drf.svg" width="48" height="48" alt="Django REST Framework" title="Django REST Framework" />
+  <img src="https://skillicons.dev/icons?i=flutter,nextjs,react,django,bootstrap&theme=dark&perline=9" />&nbsp;<img src="drf.svg" width="48" height="48" alt="Django REST Framework" title="Django REST Framework" />
   <br/><br/>
   <b>AI and computer vision</b><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark&perline=9" />&nbsp;<img src="icons/yolo.svg" width="48" height="48" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" />&nbsp;<img src="icons/mlkit.svg" width="48" height="48" alt="Google ML Kit" title="Google ML Kit" />&nbsp;<img src="icons/gemini.svg" width="48" height="48" alt="Gemini API" title="Gemini API" />
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark&perline=9" />&nbsp;<img src="yolo.svg" width="48" height="48" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" />&nbsp;<img src="mlkit.svg" width="48" height="48" alt="Google ML Kit" title="Google ML Kit" />&nbsp;<img src="gemini.svg" width="48" height="48" alt="Gemini API" title="Gemini API" />
   <br/><br/>
   <b>Databases</b><br/>
   <img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,mongodb&theme=dark&perline=9" />
   <br/><br/>
   <b>Deployment, testing and tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,github,vscode&theme=dark&perline=9" />&nbsp;<img src="icons/render.svg" width="48" height="48" alt="Render" title="Render" />&nbsp;<img src="icons/pytest.svg" width="48" height="48" alt="pytest" title="pytest" />
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,github,vscode&theme=dark&perline=9" />&nbsp;<img src="render.svg" width="48" height="48" alt="Render" title="Render" />&nbsp;<img src="pytest.svg" width="48" height="48" alt="pytest" title="pytest" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0D0221,50:3C096C,100:7B2CBF" />
